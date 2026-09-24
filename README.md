@@ -1,0 +1,34 @@
+# Daniel Buchanan
+
+**Proposal management · AI evaluation · Content governance**
+
+Founder of Stackli. I build and test AI tools for qualifying opportunities, developing proposals, and checking whether a response actually answers what was asked. The tools come out of 25 years of proposal and capture management, including more than $2B in new business facilitated at IBM and single awards as large as $801M.
+
+## What I build
+
+| Project | What it does |
+|---|---|
+| **BidStack** | Scores an opportunity against weighted win-probability factors and returns Go, Conditional-Go or No-Go with the reasoning attached, ahead of a sequential pass/fail screen. |
+| **ProposalBrain** | Parses solicitations, drafts evidence-linked content, runs compliance checks, and logs every decision so the output can be audited later. |
+| **evalStack** | Measures whether the output is right: requirement-level checks, planted-defect controls, independent review, and regression gates. |
+
+Core implementations stay private. The public work below uses fictional documents only.
+
+## Featured
+
+**[rfp-compliance-audit](https://github.com/stackli-blip/rfp-compliance-audit)**: a requirement-level audit of two federal SF330 responses against their solicitations. Fifteen zero-inference checks caught **15 of 15** planted defects. The local LLM judge failed its own mismatch control at **2 of 6** on the first pass, and the repository documents exactly why and how that was fixed.
+
+## What I measure, and why
+
+The number a tool reports is only as good as the check behind it, so I test the check first.
+
+- **Planted defects over pass rates.** Against deliberately seeded errors, my proposal judge caught **12 of 14** on a local screening model. Its pass rate had never shown that it caught anything.
+- **Baselines before claims.** When a judge ranked responses in the right order, I tested the ranking against plain response length. Length did as well. So I built an adversarial fixture: a long response with none of the required compliance content, and a short one with all of it. The judge graded the long one **Excellent** against an answer key of **Poor**, and its agreement with the key fell from 0.89 to 0.55 once the fixture could expose it.
+- **What the judge was shown.** In one audit a score rose 12 points without the documents changing, because the harness had been feeding the judge the wrong passage. I check the input before trusting the verdict.
+
+## How I work
+
+- Turn procurement requirements into explicit, reviewable checks.
+- Keep a human in the loop for factual claims, contractual commitments, and final approval.
+- Distinguish my own development from tools I have adopted or evaluated.
+- Report results with their sample size and their limits, including when the limit is that the result does not mean what it first appeared to.

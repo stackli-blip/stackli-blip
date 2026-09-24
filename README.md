@@ -16,7 +16,7 @@ Core implementations stay private. The public work below uses fictional document
 
 ## Featured
 
-**[rfp-compliance-audit](https://github.com/stackli-blip/rfp-compliance-audit)**: a requirement-level audit of two federal SF330 responses against their solicitations. Fifteen zero-inference checks caught **15 of 15** planted defects. The local LLM judge failed its own mismatch control at **2 of 6** on the first pass, and the repository documents exactly why and how that was fixed.
+**[rfp-compliance-audit](https://github.com/stackli-blip/rfp-compliance-audit)**: a requirement-level audit of two federal SF330 responses against their solicitations. Its zero-inference checks caught **15 of 15** planted defects. The local LLM judge failed its own mismatch control at **2 of 6** on the first pass, and the repository documents exactly why and how that was fixed.
 
 ## What I measure, and why
 

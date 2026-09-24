@@ -8,15 +8,17 @@ Founder of Stackli. I build and test AI tools for qualifying opportunities, deve
 
 | Project | What it does |
 |---|---|
-| **BidStack** | Scores an opportunity against weighted win-probability factors and returns Go, Conditional-Go or No-Go with the reasoning attached, ahead of a sequential pass/fail screen. |
+| [**BidStack**](https://github.com/stackli-blip/bidstack) | Screens an opportunity through a seven-phase pass/fail gate with remediation paths, then scores weighted win-probability factors and returns Go, Conditional-Go or No-Go with the reasoning attached. |
 | **ProposalBrain** | Parses solicitations, drafts evidence-linked content, runs compliance checks, and logs every decision so the output can be audited later. |
 | **evalStack** | Measures whether the output is right: requirement-level checks, planted-defect controls, independent review, and regression gates. |
 
-Core implementations stay private. The public work below uses fictional documents only.
+ProposalBrain and the evalStack core stay private. The public work below uses fictional documents and de-identified templates only.
 
 ## Featured
 
-**[rfp-compliance-audit](https://github.com/stackli-blip/rfp-compliance-audit)**: a requirement-level audit of two federal SF330 responses against their solicitations. Its zero-inference checks caught **15 of 15** planted defects. The local LLM judge failed its own mismatch control at **2 of 6** on the first pass; the repository documents why, how it was fixed, and the case where the fix still leaks.
+**[rfp-compliance-audit](https://github.com/stackli-blip/rfp-compliance-audit)**: requirement-level audits of three LLM-generated proposal corpora against the solicitations they answer: two federal SF330 responses, a statewide WIC-EBT response, and a state child-support disbursement response. Each corpus's zero-inference audit was run against planted defects before its results were reported, and caught **15 of 15**, **20 of 20** and **22 of 22**. The local LLM judge failed its own mismatch control at **2 of 6** on the first pass; the repository documents why, how it was fixed, and the case where the fix still leaks.
+
+**[bidstack](https://github.com/stackli-blip/bidstack)**: the bid/no-bid engine. A seven-phase pass/fail screen with remediation paths, a weighted win-probability score with Go, Conditional-Go and No-Go thresholds, and a compliance checklist extracted from the solicitation, shipped with the qualification framework it grew out of.
 
 ## What I measure, and why
 

@@ -2,7 +2,7 @@
 
 **Proposal management · AI evaluation · Content governance**
 
-Founder of Stackli. I build and test AI tools for qualifying opportunities, developing proposals, and checking whether a response actually answers what was asked. The tools come out of 25 years of proposal and capture management, including more than $2B in new business facilitated at IBM and single awards as large as $801M.
+Founder of Stackli. I build and test AI tools for qualifying opportunities, developing proposals, and checking whether a response actually answers what was asked. The tools come out of 26 years of proposal and capture management, including more than $2B in new business facilitated at IBM and single awards as large as $801M.
 
 ## What I build
 
